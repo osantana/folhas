@@ -4,7 +4,8 @@
 
 `mili` (5 mm grid paper) and `folhas` (technical drawing sheet with title block) are two tiny
 reportlab scripts that do the same kind of job. Keep one project, `folhas`, on a current Python
-toolchain. Local use only; no public repository.
+toolchain. The work continues mili's history and its GitHub repository, renamed to `folhas`.
+The repository is public, so personal data stays out of the code.
 
 ## Goals
 
@@ -20,8 +21,8 @@ toolchain. Local use only; no public repository.
 
 ## Non-goals
 
-- New paper sizes, new layouts, a public release, migrating mili's git history.
-- Touching `~/Work/mili`.
+- New paper sizes, new layouts, publishing to PyPI.
+- Touching the `~/Work/mili` checkout.
 
 ## Approaches
 
