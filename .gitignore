@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.env
+.DS_Store
+.idea/
+*.pdf
+
+# Leftovers from the pre-merge Poetry project
+folhas/poetry.lock
+folhas/pyproject.toml
+folhas/.python-version
