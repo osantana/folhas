@@ -7,8 +7,3 @@ __pycache__/
 .DS_Store
 .idea/
 *.pdf
-
-# Leftovers from the pre-merge Poetry project
-folhas/poetry.lock
-folhas/pyproject.toml
-folhas/.python-version
